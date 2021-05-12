@@ -47,3 +47,7 @@ Obtiene o establece el color que representará las áreas transparentes del form
 Foco 
 CausesValidation
 Obtiene o establece un valor que indica si el control hace que se realice la validación en cualquier control que requiera validación cuando recibe el foco. / Gets or sets a value indicating whether the control causes validation to be performed on any controls that require validation when it receives focus.
+
+## AccessibleDescription/ Accesible Descripción
+Es: Descripción que se proporciona a clientes con discapacidades para facilitar su acceso.
+En: Description provided to clients with disabilities to facilitate their access.
