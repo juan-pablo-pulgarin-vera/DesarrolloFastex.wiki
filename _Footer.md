@@ -1,7 +1,8 @@
 Estilo de ventana
 
 ControlBox
-Obtiene o establece un valor que indica si se muestra un cuadro de control en la barra de título del formulario. True si el formulario muestra un cuadro de control en la esquina superior derecha del formulario; de lo contrario, false. El valor predeterminado es true / Gets or sets a value indicating whether a control box is displayed in the caption bar of the form. true if the form displays a control box in the upper-right corner of the form; otherwise, false. The default is true.
+**Es:** Obtiene o establece un valor que indica si se muestra un cuadro de control en la barra de título del formulario. True si el formulario muestra un cuadro de control en la esquina superior derecha del formulario; de lo contrario, false. El valor predeterminado es true
+**En:** Gets or sets a value indicating whether a control box is displayed in the caption bar of the form. true if the form displays a control box in the upper-right corner of the form; otherwise, false. The default is true.
  
 HelpButton
 Obtiene o establece un valor que indica si se debe mostrar un botón de Ayuda en el cuadro de título del formulario. True para mostrar un botón de Ayuda en la barra de título del formulario; de lo contrario, false / Gets or sets a value indicating whether a Help button should be displayed in the caption box of the form. true to display a Help button in the form's caption bar; otherwise, false
@@ -46,7 +47,3 @@ Obtiene o establece el color que representará las áreas transparentes del form
 Foco 
 CausesValidation
 Obtiene o establece un valor que indica si el control hace que se realice la validación en cualquier control que requiera validación cuando recibe el foco. / Gets or sets a value indicating whether the control causes validation to be performed on any controls that require validation when it receives focus.
-
-_**AccessibleDescription/ Accesible Descripción**_
-**Es:** Descripción que se proporciona a clientes con discapacidades para facilitar su acceso.
-**En:** Description provided to clients with disabilities to facilitate their access.
