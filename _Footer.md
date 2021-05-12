@@ -1,7 +1,9 @@
-Estilo de ventana
+**Estilo de ventana**
 
-ControlBox
+**ControlBox**
+
 **Es:** Obtiene o establece un valor que indica si se muestra un cuadro de control en la barra de título del formulario. True si el formulario muestra un cuadro de control en la esquina superior derecha del formulario; de lo contrario, false. El valor predeterminado es true
+
 **En:** Gets or sets a value indicating whether a control box is displayed in the caption bar of the form. true if the form displays a control box in the upper-right corner of the form; otherwise, false. The default is true.
  
 HelpButton
