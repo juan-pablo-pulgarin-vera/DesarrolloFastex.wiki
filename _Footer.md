@@ -51,3 +51,12 @@ Obtiene o establece un valor que indica si el control hace que se realice la val
 ## AccessibleDescription/ Accesible Descripción
 Es: Descripción que se proporciona a clientes con discapacidades para facilitar su acceso.
 En: Description provided to clients with disabilities to facilitate their access.
+
+## AccessibleName / Nombre accesible
+Es: Nombre que se proporciona a clientes con discapacidades para facilitar su acceso.
+En: Name given to clients with disabilities to facilitate their access.
+ 
+## AccessibleRole / Rol accesible
+Es: Rol que se proporciona a clientes con discapacidades para facilitar su acceso.
+En: Role that is provided to clients with disabilities to facilitate their access.
+
