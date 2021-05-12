@@ -50,6 +50,92 @@ Foco
 CausesValidation
 Obtiene o establece un valor que indica si el control hace que se realice la validación en cualquier control que requiera validación cuando recibe el foco. / Gets or sets a value indicating whether the control causes validation to be performed on any controls that require validation when it receives focus.
 
+AUTOSCALEMODE:
+
+Es: Especifica los diferentes tipos de modos de escalado  automático admitidos por Windows Forms.
+
+En: Specifies the different types of automatic scaling modes supported by Windows Forms.
+
+AUTOSCROLL:
+
+Es: Obtiene o establece un valor que indica si el contenedor permite al usuario desplazarse a cualquier control ubicado fuera de sus límites visibles.
+
+En: Gets or sets a value indicating whether the container enables the user to scroll to any controls placed outside of its visible boundaries.
+
+ AUTOSCROLLMARGIN:
+
+Es: Obtiene o establece el tamaño del margen de desplazamiento automático.
+
+En: Gets or sets the size of the auto-scroll margin.
+
+
+AUTOSCROLLMINSIZE:
+
+Es: Obtiene o establece el tamaño mínimo del desplazamiento automatico.
+
+En: Gets or sets the minimum size of the auto-scroll.
+
+
+ AUTOSIZE:
+
+Es: La AutoSize propiedad permite a un control cambiar su tamaño
+
+En: The AutoSize property allows a control to change its siz
+
+
+AUTOSIZEMODE:
+
+Es:Obtiene o establece el modo por el que el formulario cambia de tamaño automáticamente.
+
+En:Gets or sets the mode by which the form automatically resizes itself.
+
+
+LOCATION:
+
+Es: Obtiene o establece las coordenadas de la esquina superior izquierda del control en relación con la esquina superior izquierda de su contenedor.
+
+En: Gets or sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+
+
+MAXIMUM SIZE:
+
+Es: Esta propiedad permite establecer el alto y el ancho (en píxeles) del formulario al mismo tiempo
+
+En:This property allows you to set the height and width (in pixels) of the form at the same time
+
+
+MINIMUM SIZE:
+
+Es: Se utiliza para definir el alto y ancho mínimo de un elemento dado.
+
+En: It is used to define the minimum height and width of a given element
+
+
+PADDING:
+
+Es:Establece el espacio de relleno requerido por todos los lados de un elemento.
+
+En:sets the padding space required by all sides of an element.
+
+SIZE: 
+
+Es: Sirve para cambiar el tamaño de un formulario
+
+En: Used to resize a form
+
+STARTPOSITION:
+
+Es: Indica desde qué lugar de la pantalla saldrá el formulario si será centrado o en cualquier posición.
+
+En: Indicates from where on the screen the form will come out if it will be centered or in any position.
+
+
+WINDOWSTATE:
+
+Es: La propiedad WindowState puede establecer si el formulario se inicia en estado maximizado, minimizado o normal.
+
+En: The WindowState property can set whether the form starts in a maximized, minimized, or normal state.
+
 ## AccessibleDescription/ Accesible Descripción
 Es: Descripción que se proporciona a clientes con discapacidades para facilitar su acceso.
 En: Description provided to clients with disabilities to facilitate their access.
