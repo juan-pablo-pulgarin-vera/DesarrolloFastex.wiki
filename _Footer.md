@@ -152,104 +152,130 @@ En: Role that is provided to clients with disabilities to facilitate their acces
 
 ## BlackColor
 Es: el color de fondo del componente.
+
 En: the background color of the component.
 
 ## BlackgroundImage
 Es: Insertar una imagen al fondo del formulario.
+
 En: Insert an image at the bottom of form.
 
-HorizontalResolution
+## HorizontalResolution
 Es: Resolución horizontal del BlackgroundImage.
+
 En: Horizontal resolution of the BlackgroundImage.
 
-HorizontalResolution
+## HorizontalResolution
 Es: Resolución horizontal del BlackgroundImage.
+
 En: Horizontal resolution of the BlackgroundImage.
 
-PhysicalDimension 
+## PhysicalDimension 
 Es: Dimensión física del BlackgroundImage.
+
 En: Physical dimension of the BlackgroundImage.
 
-PhysicalDimension 
+## PhysicalDimension 
 Es: Dimensión física del BlackgroundImage.
+
 En: Physical dimension of the BlackgroundImage.
 
-PixelFormat
+## PixelFormat
 Es: Formato de píxel del BlackgroundImage.
+
 En: Pixel format of the BlackgroundImage.
 
-RawFormat
+## RawFormat
 Es: Formato sin procesar del BlackgroundImage.
+
 En: Raw format of the BlackgroundImage.
 
-Size 
+## Size 
 Es: Tamaño del control, en pixeles en el BlackgroundImage. 
+
 En: The size of the control, in pixels in the BlackgroundImage.
 
-Size 
+## Size 
 Es: Tamaño del control, en pixeles en el BlackgroundImage. 
+
 En: The size of the control, in pixels in the BlackgroundImage.
 
-Tag
+## Tag
 Es: Etiqueta (guardar palabras claves).
+
 En: Tag(save keywords).
 
-VerticalResolution 
+## VerticalResolution 
 Es: Resolución vertical del BlackgroundImage.
+
 En: Vertical resolution of the BlackgroundImage.
 
-BlackgroundImageLayout
+## BlackgroundImageLayout
 Es: Diseño de imagen de fondo utilizada para el componente.
+
 En: Background image layout used for the component.
 
-Cursor
+## Cursor
 Es: Cursos que aparece al pasar el puntero por el control.
+
 En: Courses that appear when you hover over the control.
 
-Font
+## Font
 Es: Modificar la fuente, tipo de fuente y el tamaño al texto.
+
 En: Modify the font, font type and size to the text.
 
-Name
+## Name
 Es: Nombre de la fuente del texto.
+
 En: Name of the text font.
 
-Unit
+## Unit
 Es: Unidad del text.
+
 En: Unit of the text.
 
-Bold
+## Bold
 Es: Agregar negrita al texto.
+
 En: Add bold to text.
 
-Gdicharset
-Es: Juego de caracteres
-En: Set of characters
+## Gdicharset
+Es: Juego de caracteres.
 
-GdiVerticalFont
+En: Set of characters.
+
+## GdiVerticalFont
 Es: Fuente vertical del texto.
+
 En: Vertical font of the text.
 
-Italic
+## Italic
 Es: Texto cursivo.
+
 En: Italic text.
 
-Strikeout
+## Strikeout
 Es: Tachar el texto.
+
 En: Cross out the text.
 
-Underline
+## Underline
 Es: Texto subrayado.
+
 En: Underlined text.
 
-Forecolor 
+## Forecolor 
 Es: Color del texto.
+
 En: Text color.
 
-FormBorderStyle
+## FormBorderStyle
 Es: Estilo del borde.
+
 En: Edge style.
 
-RightToLeft
+## RightToLeft
 Es: De derecha a izquierda.
+
 En: From right to left.
