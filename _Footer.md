@@ -279,3 +279,24 @@ En: Edge style.
 Es: De derecha a izquierda.
 
 En: From right to left.
+
+DATOS\DATA
+
+Application Settings\ Configuración De La Aplicación
+ES: crea una categoría de configuración de Visual Studio y la usa para guardar valores y restaurarlos desde un archivo de configuración. Una categoría de configuración es un grupo de propiedades relacionadas que aparecen como un "punto de configuración personalizada"; es decir, como una casilla de verificación en el asistente de configuración de importación y exportación .
+EN: Creates a Visual Studio configuration category and uses it to save values and restore them from a configuration file. A configuration category is a group of related properties that appear as a "custom configuration point"; that is, as a check box in the import/export configuration wizard.
+
+
+Databindings\ Enlaces De Datos
+ES: El uso más común de la vinculación de datos simple implica vincular un solo elemento de datos, como el valor de una columna en una tabla, a un control en un formulario.
+EN:  The most common use of simple data binding involves binding a single data element, such as the value of a column in a table, to a control on a form.
+
+Tag\ Etiqueta
+ES: datos definidos por el usuario asociados con el objeto
+EN: user-defined data associated with the object
+
+FOCO/FOCO
+
+Causesvalidation
+ES: indica si ese componente genera eventos de validación
+EN: indicates whether that component generates validation events
